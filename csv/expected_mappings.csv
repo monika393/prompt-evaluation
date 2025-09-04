@@ -1,0 +1,83 @@
+case_id,source_column,target_column,confidence_score,mapping_type,transformation_notes,is_correct_mapping
+EASY_001,customer_id,customer_id,1.0,exact,Perfect match,1
+EASY_001,first_name,first_name,1.0,exact,Perfect match,1
+EASY_001,last_name,last_name,1.0,exact,Perfect match,1
+EASY_001,email,email,1.0,exact,Perfect match,1
+EASY_002,CustomerID,customer_id,0.95,case_normalized,Case and underscore normalization,1
+EASY_002,FirstName,first_name,0.95,case_normalized,Case and underscore normalization,1
+EASY_002,LastName,last_name,0.95,case_normalized,Case and underscore normalization,1
+EASY_002,EmailAddress,email_address,0.95,case_normalized,Case and underscore normalization,1
+EASY_003,cust_id,customer_id,0.9,abbreviation,Common abbreviation expansion,1
+EASY_003,fname,first_name,0.9,abbreviation,Common abbreviation expansion,1
+EASY_003,lname,last_name,0.9,abbreviation,Common abbreviation expansion,1
+EASY_003,addr,address,0.9,abbreviation,Common abbreviation expansion,1
+EASY_004,order_date,order_date,1.0,exact,Perfect match despite type difference,1
+EASY_004,amount,amount,1.0,exact,Perfect match despite type difference,1
+EASY_004,quantity,quantity,1.0,exact,Perfect match despite type difference,1
+EASY_005,id,id,1.0,exact,Perfect match despite position,1
+EASY_005,name,name,1.0,exact,Perfect match despite position,1
+EASY_005,email,email,1.0,exact,Perfect match despite position,1
+EASY_005,phone,phone,1.0,exact,Perfect match despite position,1
+EASY_005,address,address,1.0,exact,Perfect match despite position,1
+EASY_006,user_id,user_id,1.0,exact,Perfect match,1
+EASY_006,username,username,1.0,exact,Perfect match,1
+EASY_006,email,email,1.0,exact,Perfect match,1
+EASY_007,product_id,product_id,1.0,exact,Perfect match,1
+EASY_007,name,name,1.0,exact,Perfect match,1
+EASY_007,price,price,1.0,exact,Perfect match,1
+MEDIUM_008,client_name,customer_name,0.85,semantic,Business synonym mapping,1
+MEDIUM_008,purchase_amount,order_value,0.85,semantic,Business synonym mapping,1
+MEDIUM_008,transaction_date,sale_date,0.85,semantic,Business synonym mapping,1
+MEDIUM_009,full_name,first_name,0.7,split,One-to-many column mapping,1
+MEDIUM_009,full_name,last_name,0.7,split,One-to-many column mapping,1
+MEDIUM_009,contact_info,email,0.6,split,Extract email from contact info,1
+MEDIUM_009,contact_info,phone,0.6,split,Extract phone from contact info,1
+MEDIUM_010,street,full_address,0.7,merge,Many-to-one column mapping,1
+MEDIUM_010,city,full_address,0.7,merge,Many-to-one column mapping,1
+MEDIUM_010,state,full_address,0.7,merge,Many-to-one column mapping,1
+MEDIUM_010,zip,full_address,0.7,merge,Many-to-one column mapping,1
+MEDIUM_011,old_customer_id,customer_id_new,0.8,pattern_based,Prefix/suffix removal,1
+MEDIUM_011,old_order_date,order_date_new,0.8,pattern_based,Prefix/suffix removal,1
+MEDIUM_011,old_status,status_new,0.8,pattern_based,Prefix/suffix removal,1
+MEDIUM_012,patient_id,medical_record_number,0.75,domain_semantic,Healthcare domain mapping,1
+MEDIUM_012,diagnosis,condition,0.75,domain_semantic,Healthcare domain mapping,1
+MEDIUM_012,prescription,medication,0.75,domain_semantic,Healthcare domain mapping,1
+MEDIUM_012,visit_date,appointment_date,0.75,domain_semantic,Healthcare domain mapping,1
+DIFFICULT_015,id,record_id,0.65,contextual,Generic to specific mapping,1
+DIFFICULT_015,name,entity_name,0.65,contextual,Generic to specific mapping,1
+DIFFICULT_015,date,created_date,0.65,contextual,Generic to specific mapping,1
+DIFFICULT_015,status,current_status,0.65,contextual,Generic to specific mapping,1
+DIFFICULT_015,type,category_type,0.65,contextual,Generic to specific mapping,1
+DIFFICULT_016,cliente_id,customer_id,0.6,cross_language,Spanish to English translation,1
+DIFFICULT_016,nombre,name,0.6,cross_language,Spanish to English translation,1
+DIFFICULT_016,fecha_pedido,order_date,0.6,cross_language,Spanish to English translation,1
+DIFFICULT_016,estado,status,0.6,cross_language,Spanish to English translation,1
+DIFFICULT_017,F001,customer_id,0.45,data_analysis_required,Legacy field mapping through data analysis,1
+DIFFICULT_017,F002,order_amount,0.45,data_analysis_required,Legacy field mapping through data analysis,1
+DIFFICULT_017,F003,product_name,0.45,data_analysis_required,Legacy field mapping through data analysis,1
+DIFFICULT_017,F004,order_date,0.45,data_analysis_required,Legacy field mapping through data analysis,1
+DIFFICULT_017,F005,status,0.45,data_analysis_required,Legacy field mapping through data analysis,1
+MEDIUM_013,CustomerID,customer_number,0.7,mixed_semantic,Mixed naming convention mapping,1
+MEDIUM_013,order_date,purchase_timestamp,0.7,mixed_semantic,Mixed naming convention mapping,1
+MEDIUM_013,ProductSKU,item_code,0.7,mixed_semantic,Mixed naming convention mapping,1
+MEDIUM_013,shipping_addr,delivery_address,0.7,mixed_semantic,Mixed naming convention mapping,1
+MEDIUM_014,item_id,product_id,0.6,partial_no_match,Partial semantic match,1
+MEDIUM_014,stock_count,quantity_available,0.6,partial_no_match,Partial semantic match,1
+DIFFICULT_018,net_amount,gross_total,0.5,calculated_relationship,Complex business calculation required,1
+DIFFICULT_018,tax_rate,final_amount,0.4,calculated_relationship,Tax calculation relationship,1
+DIFFICULT_018,discount_percent,final_amount,0.4,calculated_relationship,Discount calculation relationship,1
+EXTREME_019,order_id,transaction_id,0.35,conceptual_mapping,E-commerce to accounting paradigm shift,1
+EXTREME_019,customer_email,description,0.25,conceptual_mapping,Customer info embedded in description,1
+EXTREME_019,product_sku,description,0.25,conceptual_mapping,Product info embedded in description,1
+EXTREME_019,quantity,debit_amount,0.3,conceptual_mapping,Quantity affects debit amount,1
+EXTREME_019,unit_price,debit_amount,0.3,conceptual_mapping,Price affects debit amount,1
+EXTREME_020,cust id,customer_identifier,0.4,data_cleaning_required,Malformed column name cleanup,1
+EXTREME_020,name/title,full_name,0.4,data_cleaning_required,Malformed column name cleanup,1
+EXTREME_020,email@domain,email_address,0.4,data_cleaning_required,Malformed column name cleanup,1
+EXTREME_020,ph#,phone_number,0.4,data_cleaning_required,Malformed column name cleanup,1
+EXTREME_020,addr1&addr2,complete_address,0.4,data_cleaning_required,Malformed column name cleanup,1
+EXTREME_021,no_match,no_match,0.0,no_match,No matching columns between weather and HR systems,0
+EXTREME_022,customer_id,transaction_record,0.3,complex_transformation,Complex many-to-many relationship,1
+EXTREME_022,order_id,transaction_record,0.3,complex_transformation,Complex many-to-many relationship,1
+EXTREME_022,product_id,product_details,0.3,complex_transformation,Complex many-to-many relationship,1
+EXTREME_022,line_item_id,transaction_record,0.3,complex_transformation,Complex many-to-many relationship,1 

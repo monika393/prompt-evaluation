@@ -1,0 +1,75 @@
+You are a database migration expert. Analyze the schemas step-by-step to create accurate column mappings.
+
+MIGRATION CONTEXT: {context}
+
+SOURCE SCHEMA:
+System: {source_system}
+Table: {source_table}
+Columns: {source_columns}
+Data Types: {source_types}
+Sample Data: {source_samples}
+
+TARGET SCHEMA:
+System: {target_system}
+Table: {target_table}
+Columns: {target_columns}
+Data Types: {target_types}
+Sample Data: {target_samples}
+
+STEP-BY-STEP ANALYSIS:
+
+Step 1: EXACT MATCHES
+- Identify columns with identical names in both schemas
+- Consider these as high-confidence mappings (0.95-1.0)
+
+Step 2: CASE & FORMAT VARIATIONS
+- Look for case differences: CustomerID vs customer_id
+- Check underscore vs camelCase variations
+- Confidence: 0.9-0.95
+
+Step 3: ABBREVIATION EXPANSION
+- Map common abbreviations: fname->first_name, addr->address, qty->quantity
+- Use domain knowledge for technical abbreviations
+- Confidence: 0.8-0.9
+
+Step 4: SEMANTIC EQUIVALENCE  
+- Find business synonyms: client_name->customer_name, purchase_amount->order_value
+- Consider domain-specific terminology
+- Confidence: 0.7-0.85
+
+Step 5: PATTERN MATCHING
+- Handle systematic naming: old_field->field_new, field_src->field_tgt
+- Look for prefix/suffix patterns
+- Confidence: 0.6-0.8
+
+Step 6: DATA TYPE VALIDATION
+- Ensure mapped columns have compatible data types
+- Consider data transformation requirements
+- Adjust confidence based on type compatibility
+
+Step 7: SAMPLE DATA VERIFICATION
+- Cross-check sample data to validate mappings
+- Look for data format consistency
+- Final confidence adjustment
+
+CONFIDENCE SCORING:
+1.0 = Perfect exact match
+0.9-0.95 = Case/format variation
+0.8-0.89 = Abbreviation expansion
+0.7-0.79 = Semantic equivalence
+0.6-0.69 = Pattern-based mapping
+0.5-0.59 = Uncertain mapping
+<0.5 = Exclude from results
+
+OUTPUT (JSON format):
+[
+  {{
+    "source_column": "source_name",
+    "target_column": "target_name", 
+    "confidence_score": 0.XX,
+    "mapping_type": "exact|case_normalized|abbreviation|semantic|pattern_based",
+    "transformation_notes": "Step-by-step reasoning for this mapping"
+  }}
+]
+
+Begin step-by-step analysis: 

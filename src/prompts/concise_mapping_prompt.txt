@@ -1,0 +1,26 @@
+You are a data mapping expert. Map columns from source to target system.
+
+CONTEXT: {context}
+
+SOURCE: {source_system} - {source_table}
+Columns: {source_columns}
+Types: {source_types}
+Samples: {source_samples}
+
+TARGET: {target_system} - {target_table}  
+Columns: {target_columns}
+Types: {target_types}
+Samples: {target_samples}
+
+RULES:
+- Match exact names first
+- Handle case differences (ID vs id)
+- Expand abbreviations (fname -> first_name)
+- Find semantic matches (client -> customer)
+- Consider prefixes/suffixes (old_name -> name_new)
+- Score confidence 0.5-1.0
+
+JSON OUTPUT:
+[{{"source_column": "col1", "target_column": "col2", "confidence_score": 0.9, "mapping_type": "exact", "transformation_notes": "reason"}}]
+
+Mappings: 

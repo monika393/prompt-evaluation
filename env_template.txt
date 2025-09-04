@@ -1,0 +1,13 @@
+# Copy this file to .env and fill in your actual values
+# OpenAI Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Optional: Override default model (default: gpt-3.5-turbo)
+# OPENAI_MODEL=gpt-4
+
+# Optional: Override default temperature (default: 0)
+# OPENAI_TEMPERATURE=0.1
+
+# Optional: LangSmith tracing (for debugging)
+# LANGCHAIN_TRACING_V2=true
+# LANGCHAIN_API_KEY=your_langsmith_api_key_here 
