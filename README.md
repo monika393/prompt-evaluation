@@ -2,7 +2,7 @@
 
 A comprehensive evaluation framework for testing and improving CSV column mapping prompts using [LangChain's evaluation capabilities](https://python.langchain.com/docs/concepts/evaluation/). This repository provides tools to systematically evaluate prompt performance, identify failure patterns, and iteratively improve prompts for better accuracy in data migration scenarios.
 
-## 🎯 Purpose
+## Purpose
 
 This repository addresses a critical challenge in data migration: **automatically mapping columns between different CSV schemas** when migrating data from one system to another. During system migrations, table names, column names, and data types often change, making manual mapping time-consuming and error-prone.
 
@@ -12,7 +12,7 @@ This repository addresses a critical challenge in data migration: **automaticall
 - **Data Transformation**: Handling schema evolution in data pipelines
 - **ETL Processes**: Automated column mapping in extract-transform-load workflows
 
-## 🏗️ Architecture
+## Architecture
 
 The repository is organized into a modular, maintainable structure:
 
@@ -45,7 +45,7 @@ langchain-evaluator/
 └── requirements.txt              # Dependencies
 ```
 
-## 📊 Evaluation Methodology
+## Evaluation Methodology
 
 ### LangChain Evaluation Framework
 
@@ -97,7 +97,7 @@ Our evaluation covers **22 diverse test scenarios** across difficulty levels:
 - **Legacy Migration**: Mainframe and legacy system formats
 - **AI-Generated**: Machine-generated schema variations
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Setup Environment
 
@@ -139,7 +139,7 @@ python test_setup.py
 python simple_demo.py
 ```
 
-## 🔧 Usage Guide
+## Usage Guide
 
 ### Main Evaluation Demo
 
@@ -195,7 +195,7 @@ python debug_cases.py patterns
 python debug_cases.py suggest CASE_ID
 ```
 
-## 🔄 Iterative Prompt Improvement Workflow
+## Iterative Prompt Improvement Workflow
 
 ### Step 1: Baseline Evaluation
 ```bash
@@ -259,7 +259,7 @@ python simple_demo.py
 - Identify remaining problem areas
 - Repeat the cycle for continuous improvement
 
-## 📈 Understanding Evaluation Results
+## Understanding Evaluation Results
 
 ### LangChain Evaluation Scores
 
@@ -286,7 +286,7 @@ python simple_demo.py
 **Both Low**: Fundamental prompt issues requiring significant improvement
 **Both High**: Well-performing prompts suitable for production use
 
-## 🛠️ Customization
+## Customization
 
 ### Adding New Test Cases
 
@@ -307,7 +307,7 @@ python simple_demo.py
 2. **Adjust Metrics**: Customize calculations in `src/evaluation/metrics.py`
 3. **Add New Evaluators**: Create additional evaluation methods as needed
 
-## 📋 Dependencies
+## Dependencies
 
 - **Python 3.8+**
 - **LangChain**: LLM framework and evaluation capabilities
@@ -317,7 +317,7 @@ python simple_demo.py
 - **Scikit-learn**: Traditional metrics calculation
 - **Python-dotenv**: Environment variable management
 
-## 🤝 Contributing
+## Contributing
 
 1. **Fork the repository**
 2. **Create feature branch**: `git checkout -b feature/improvement`
@@ -325,11 +325,11 @@ python simple_demo.py
 4. **Test thoroughly**: Use debugging tools to validate changes
 5. **Submit pull request**: Include evaluation results and documentation
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **LangChain Team**: For providing the [evaluation framework](https://python.langchain.com/docs/concepts/evaluation/)
 - **OpenAI**: For GPT models enabling semantic understanding
@@ -337,9 +337,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Ready to improve your CSV column mapping prompts?** Start with `python simple_demo.py` to see current performance, then use `python debug_cases.py` to dive deep into specific issues and iteratively improve your prompts! 🚀
+**Ready to improve your CSV column mapping prompts?** Start with `python simple_demo.py` to see current performance, then use `python debug_cases.py` to dive deep into specific issues and iteratively improve your prompts!
 
-## 📊 Evaluation Workflow Diagram
+## Evaluation Workflow Diagram
 
 The following diagram illustrates our comprehensive evaluation workflow using LangChain's evaluation framework:
 
@@ -354,4 +354,3 @@ This workflow demonstrates how we systematically evaluate CSV column mapping pro
 5. **Output Layer**: Results, recommendations, and iterative improvement cycle
 
 The iterative improvement cycle (shown in orange) allows for continuous refinement of prompts based on evaluation results and failure analysis.
-
